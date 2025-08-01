@@ -36,7 +36,7 @@ program
             type: 'input',
             name: 'filePath',
             message: 'Enter path to your resume PDF file:',
-            default: './Resume_NguyenThanhThang.pdf',
+            default: 'ex: ./Resume_YourName.pdf',
             validate: (input) => {
               if (!input) return 'Please enter a file path';
               if (!fs.existsSync(input)) return 'File does not exist';
@@ -175,7 +175,7 @@ program
         type: 'input',
         name: 'defaultResumePath',
         message: 'Default resume file path:',
-        default: './Resume_NguyenThanhThang.pdf'
+        default: 'ex: ./Resume_YourName.pdf'
       },
       {
         type: 'confirm',
