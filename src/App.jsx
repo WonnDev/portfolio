@@ -38,81 +38,99 @@ const staggerChildren = {
 
 // Skills data
 const skills = {
-  frontend: ['React.js', 'TypeScript', 'Next.js', 'Redux', 'Tailwind CSS', 'Ant Design'],
-  backend: ['Node.js', 'NestJS', 'Express.js', 'Flask', 'MongoDB', 'PostgreSQL'],
-  tools: ['Docker', 'CI/CD', 'Git', 'Webpack', 'Vite', 'Jest']
+  "frontend": [
+    "JavaScript",
+    "TypeScript",
+    "React.js",
+    "Next.js",
+    "React",
+    "Redux",
+    "Bootstrap",
+    "Tailwind"
+  ],
+  "backend": [
+    "JavaScript",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "Nest.js",
+    "MySQL",
+    "PostgreSQL",
+    "GraphQL"
+  ],
+  "tools": [
+    "TypeScript",
+    "GraphQL",
+    "Git",
+    "git",
+    "Kubernetes"
+  ]
 };
 
 // Projects data
 const projects = [
   {
-    title: "Fund Credit Trading Platform",
-    description: "A comprehensive financial trading platform built with modern React architecture and secure authentication.",
-    tech: ["React.js", "TypeScript", "Redux", "Ant Design", "Node.js"],
-    company: "Tinh Van Software",
-    year: "2024",
-    status: "Production"
+    "name": "Alcovault",
+    "description": "Full-stack auction platform with ReactJS frontend and Node.js backend, handling 350k+ requests daily with optimized API Gateway.",
+    "technologies": [
+      "React.js",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB"
+    ],
+    "github": "https://github.com/yourusername/project",
+    "demo": "https://alcovault.com"
   },
   {
-    title: "Enterprise Operations System",
-    description: "Large-scale retail chain management dashboard with real-time analytics and inventory tracking.",
-    tech: ["React.js", "TypeScript", "Chart.js", "Material-UI", "MongoDB"],
-    company: "Enterprise Client",
-    year: "2022-2024",
-    status: "Production"
+    "name": "TicketCoup",
+    "description": "Modern ticketing platform built with Next.js and ReactJS, featuring admin dashboard and high-performance backend API.",
+    "technologies": [
+      "React.js",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB"
+    ],
+    "github": "https://github.com/yourusername/project",
+    "demo": "https://ticketcoup.com"
   },
   {
-    title: "Document Management System",
-    description: "Secure document handling system with role-based access control and QR code integration for banking sector.",
-    tech: ["React.js", "Redux", "Node.js", "PostgreSQL", "Docker"],
-    company: "FFH Global",
-    year: "2020",
-    status: "Production"
+    "name": "Whiskyfirst",
+    "description": "Group purchase platform for whisky enthusiasts, subsidiary of Alcovault with full-stack React and Node.js implementation.",
+    "technologies": [
+      "React.js",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB"
+    ],
+    "github": "https://github.com/yourusername/project",
+    "demo": "https://whiskyfirst.com"
   },
   {
-    title: "Social Media Platform",
-    description: "Real-time forum platform with server-side rendering and advanced security features.",
-    tech: ["Next.js", "Firebase", "React.js", "reCAPTCHA"],
-    company: "Personal Project",
-    year: "2023",
-    status: "Live"
+    "name": "Bookstore Mobile App",
+    "description": "Microservice-based mobile application for bookstore management, developed as graduation project with React Native and NestJS.",
+    "technologies": [
+      "React Native",
+      "Node.js",
+      "MongoDB",
+      "Docker",
+      "Kubernetes"
+    ],
+    "github": "https://github.com/yourusername/project",
+    "demo": "https://demo-link.com"
   }
 ];
 
 // Experience data
 const experiences = [
   {
-    company: "Tinh Van Software",
-    position: "Senior Frontend Developer",
-    period: "2024 - Present",
-    description: "Leading development of fund credit trading platform with focus on performance optimization and user experience.",
-    achievements: [
-      "Improved application performance by 40% through code splitting and lazy loading",
-      "Implemented real-time trading features with WebSocket integration",
-      "Led code review process and mentored junior developers"
-    ]
-  },
-  {
-    company: "Enterprise Operations System",
-    position: "Fullstack Developer",
-    period: "2022 - 2024",
-    description: "Developed comprehensive retail chain management dashboard serving 500+ stores nationwide.",
-    achievements: [
-      "Built scalable microservices architecture handling 10k+ concurrent users",
-      "Implemented advanced analytics dashboard with real-time data visualization",
-      "Reduced system response time by 60% through database optimization"
-    ]
-  },
-  {
-    company: "FFH Global",
-    position: "Frontend Developer",
-    period: "2020 - 2022",
-    description: "Created secure document management systems for banking and financial institutions.",
-    achievements: [
-      "Developed role-based access control system with 99.9% security compliance",
-      "Integrated QR code generation and scanning for document tracking",
-      "Delivered projects 20% ahead of schedule with zero critical bugs"
-    ]
+    "company": "Company",
+    "position": "\nFullstack Developer",
+    "period": "2022 - Present",
+    "description": "Working on various projects and technologies.",
+    "achievements": []
   }
 ];
 
@@ -141,7 +159,7 @@ const Navigation = ({ activeSection, onNavigationClick, isOpen, setIsOpen }) => 
         isOpen ? 'translate-x-0' : '-translate-x-full'
       } md:translate-x-0`}>
         <div className="p-6">
-          <div className="text-2xl font-bold gradient-text mb-8">NTT</div>
+          <div className="text-2xl font-bold gradient-text mb-8">NVT</div>
           <ul className="space-y-2">
             {navItems.map((item) => {
               const Icon = item.icon;
@@ -197,7 +215,7 @@ const HeroSection = () => {
           className="mb-8"
         >
           <div className="w-32 h-32 mx-auto mb-6 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white text-4xl font-bold float-animation">
-            NTT
+            NVT
           </div>
         </motion.div>
         
@@ -205,22 +223,22 @@ const HeroSection = () => {
           variants={fadeInUp}
           className="text-5xl md:text-7xl font-bold mb-4"
         >
-          <span className="gradient-text">Nguyen Thanh Thang</span>
+          <span className="gradient-text">Nguyen Van Toan</span>
         </motion.h1>
         
         <motion.p
           variants={fadeInUp}
           className="text-xl md:text-2xl text-gray-600 mb-6"
         >
-          Senior Frontend/Fullstack Developer
+          Frontend Developer & UI/UX Enthusiast
         </motion.p>
         
         <motion.p
           variants={fadeInUp}
           className="text-lg text-gray-500 mb-8 max-w-2xl mx-auto"
         >
-          4+ years crafting exceptional web experiences with React, TypeScript, and modern technologies. 
-          Passionate about building scalable applications that make a difference.
+          Experienced frontend developer with expertise in React, Next.js, and modern web technologies. 
+          Passionate about creating responsive and user-friendly applications.
         </motion.p>
         
         <motion.div
@@ -228,13 +246,37 @@ const HeroSection = () => {
           className="flex flex-wrap justify-center gap-4 mb-8"
         >
           <div className="flex items-center space-x-2 text-gray-600">
-            <MapPin size={16} />
-            <span>Ho Chi Minh City, Vietnam</span>
+            <Calendar size={16} />
+            <span>06/08/2000</span>
           </div>
           <div className="flex items-center space-x-2 text-gray-600">
-            <Calendar size={16} />
-            <span>Available for opportunities</span>
+            <MapPin size={16} />
+            <span>Ho Chi Minh City</span>
           </div>
+        </motion.div>
+        
+        <motion.div
+          variants={fadeInUp}
+          className="flex justify-center space-x-4 mb-8"
+        >
+          <a
+            href="https://github.com/toanerrors"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center space-x-2 text-gray-600 hover:text-gray-800 transition-all"
+          >
+            <Github size={18} />
+            <span className="hidden sm:inline">GitHub</span>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/khanhnq146"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center space-x-2 text-gray-600 hover:text-blue-600 transition-all"
+          >
+            <Linkedin size={18} />
+            <span className="hidden sm:inline">LinkedIn</span>
+          </a>
         </motion.div>
         
         <motion.div
@@ -446,7 +488,7 @@ const ProjectsSection = () => {
               
               <div className="mb-4">
                 <div className="flex flex-wrap gap-2">
-                  {project.tech.map((tech) => (
+                  {(project.technologies || project.tech || []).map((tech) => (
                     <span
                       key={tech}
                       className="px-2 py-1 bg-gray-100 text-gray-700 rounded text-sm"
@@ -496,23 +538,22 @@ const ContactSection = () => {
           <div className="bg-white p-8 rounded-xl shadow-lg card-hover">
             <Mail className="w-12 h-12 text-blue-500 mx-auto mb-4" />
             <h3 className="text-xl font-semibold mb-2">Email</h3>
-            <a href="mailto:thangnt1502@gmail.com" className="text-gray-600 hover:text-blue-500">
-              thangnt1502@gmail.com
+            <a href="mailto:405toanerror2000@gmail.com" className="text-gray-600 hover:text-blue-500">
+              405toanerror2000@gmail.com
             </a>
           </div>
           
           <div className="bg-white p-8 rounded-xl shadow-lg card-hover">
             <Phone className="w-12 h-12 text-green-500 mx-auto mb-4" />
             <h3 className="text-xl font-semibold mb-2">Phone</h3>
-            <a href="tel:+84922006987" className="text-gray-600 hover:text-green-500">
-              +84 92 200 6987
-            </a>
+            <a href="tel:+84869806" className="text-gray-600 hover:text-green-500">
+              +84 869 806 ***</a>
           </div>
         </motion.div>
 
         <motion.div variants={fadeInUp} className="flex justify-center space-x-6">
           <a
-            href="https://github.com/thangnt1502"
+            href="https://github.com/toanerrors"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center space-x-2 bg-gray-800 text-white px-6 py-3 rounded-full hover:bg-gray-700 transition-all"
@@ -521,7 +562,16 @@ const ContactSection = () => {
             <span>GitHub</span>
           </a>
           <a
-            href="mailto:thangnt1502@gmail.com"
+            href="https://www.linkedin.com/in/khanhnq146"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center space-x-2 bg-blue-600 text-white px-6 py-3 rounded-full hover:bg-blue-700 transition-all"
+          >
+            <Linkedin size={20} />
+            <span>LinkedIn</span>
+          </a>
+          <a
+            href="mailto:405toanerror2000@gmail.com"
             className="flex items-center space-x-2 bg-blue-500 text-white px-6 py-3 rounded-full hover:bg-blue-600 transition-all"
           >
             <Mail size={20} />
